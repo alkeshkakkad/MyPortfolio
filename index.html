@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alkesh Kakkad - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Alkesh Kakkad</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image-container">
+                    <img src="PassportSizePhoto.jpg" alt="Alkesh Kakkad" class="profile-image">
+                </div>
+                <h1 class="hero-title">Alkesh Kakkad</h1>
+                <p class="hero-subtitle">Principal Oracle Siebel CRM Consultant</p>
+                <p class="hero-description">18+ years of experience in equities front office business, order management systems, and exchange connectivity</p>
+                <button id="cta-button" class="cta-button">Get In Touch</button>
+                <p id="button-message" class="button-message"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Alkesh Kakkad, a Principal Oracle Siebel CRM Consultant with 18+ years 
+                        of experience specialized in object-oriented approach to develop and support cost-efficient 
+                        and memory-efficient tools for equities front office business.
+                    </p>
+                    <p>
+                        My extensive background spans the complete lifecycle of software development process 
+                        including requirements gathering, design, coding, testing, debugging and maintenance. 
+                        I have proven track record for designing and implementing flexible solutions which support 
+                        functional changes and achieve cost reduction without compromising functionality.
+                    </p>
+                    <p>
+                        I have around 8+ years of experience in APAC Equities Trading OMS development and support, 
+                        with deep knowledge in Client Connectivity, Order management systems, and Exchange Connectivity systems.
+                    </p>
+                </div>
+                <div class="skills">
+                    <h3>Skills & Technologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">Unix Shell</div>
+                        <div class="skill-item">Q/R Programming</div>
+                        <div class="skill-item">FIX Protocol</div>
+                        <div class="skill-item">Oracle DB</div>
+                        <div class="skill-item">Timesten</div>
+                        <div class="skill-item">Tibco RV</div>
+                        <div class="skill-item">Linux</div>
+                        <div class="skill-item">Eclipse RCP</div>
+                        <div class="skill-item">Appia FIX</div>
+                        <div class="skill-item">TransactTools</div>
+                        <div class="skill-item">AWS</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: NEO -->
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&h=400&fit=crop" alt="Trading System" class="project-image">
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">NEO - New Equity OMS</h3>
+                        <span class="project-badge">Trading System</span>
+                    </div>
+                    <p class="project-description">
+                        Cash Equity Trading Order Management System (OMS) used for Asia markets with capability 
+                        to create, amend and cancel orders for HT and LT flow. Features thick client GUI using 
+                        Eclipse RCP deployed on user desktop and sends messages to Java server process on Linux 
+                        host using Tibco RV multicast. Uses Oracle DB for reference data maintenance and Timesten 
+                        for in-memory trading transactions providing SQL interface for fast insert, update and data 
+                        retrieval. For upstream and downstream connectivity uses Appia as FIX engine.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">FIX</span>
+                        <span class="tech-tag">Linux</span>
+                        <span class="tech-tag">Eclipse RCP</span>
+                        <span class="tech-tag">Oracle DB</span>
+                        <span class="tech-tag">Timesten</span>
+                        <span class="tech-tag">Appia FIX</span>
+                        <span class="tech-tag">Tibco RV</span>
+                    </div>
+                    <div class="project-details">
+                        <strong>Client:</strong> JPMorgan Chase | <strong>Duration:</strong> 4 years | <strong>Role:</strong> Design + Develop + Support
+                    </div>
+                </div>
+
+                <!-- Project 2: EXB Core -->
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=400&fit=crop" alt="Execution Bus Platform" class="project-image">
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">EXB Core - Execution Bus</h3>
+                        <span class="project-badge">Execution Platform</span>
+                    </div>
+                    <p class="project-description">
+                        Execution Bus platform used as backbone to interact with different components including 
+                        SOR, Algo, FIX router, Exchange connectivity, etc. Based on Ultra Messaging Engine 
+                        provided by 29 West which provides asynchronous broker-less communication with the system. 
+                        Features reliable communication over UDP and compressing messages using Google Protobuf 
+                        for efficient communication. Configures core components to concentrate on functionality 
+                        while relying on Execution bus for common functionality like persistence (using UME), 
+                        recovery (using RSM), Reference data (using RDV) and feed to back office and middle 
+                        office system (using proxy).
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">FIX</span>
+                        <span class="tech-tag">Linux</span>
+                        <span class="tech-tag">Ultra Messaging</span>
+                        <span class="tech-tag">Google Protobuf</span>
+                        <span class="tech-tag">TransactTools</span>
+                        <span class="tech-tag">UME</span>
+                    </div>
+                    <div class="project-details">
+                        <strong>Client:</strong> JPMorgan Chase | <strong>Duration:</strong> 5 years | <strong>Role:</strong> Developer + Support
+                    </div>
+                </div>
+
+                <!-- Project 3: CEL -->
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop" alt="Exchange Connectivity" class="project-image">
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">CEL - Consolidated Exchange Layer</h3>
+                        <span class="project-badge">Exchange Connectivity</span>
+                    </div>
+                    <p class="project-description">
+                        Consolidated Exchange Layer receives trade messages from different OMS systems. CEL 
+                        transforms and routes the received messages to different exchanges. The transformation 
+                        is done as per the exchange specification. If the receiving exchange is FIX compliant, 
+                        then CEL sends the message to Appia (FIX engine) which sends to exchange, else it sends 
+                        it to appropriate exchange adaptor. Supports FIX certifications and provides 3rd level 
+                        production support for order routing and trade reporting issues.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">FIX</span>
+                        <span class="tech-tag">UNIX</span>
+                        <span class="tech-tag">Appia FIX</span>
+                        <span class="tech-tag">Exchange Adapters</span>
+                    </div>
+                    <div class="project-details">
+                        <strong>Client:</strong> Lehman Brothers (Nomura) | <strong>Duration:</strong> 15 months | <strong>Role:</strong> Developer + Support
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-text">
+                    I'm always open to discussing new opportunities, interesting projects, 
+                    or just having a conversation about technology and development.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Email:</strong>
+                        <a href="mailto:alkesh.kakkad@gmail.com">alkesh.kakkad@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Mobile:</strong>
+                        <a href="tel:+919819979394">+91 9819979394</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>LinkedIn:</strong>
+                        <a href="https://linkedin.com/in/alkeshkakkad" target="_blank">linkedin.com/in/alkeshkakkad</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>GitHub:</strong>
+                        <a href="https://github.com/alkeshkakkad" target="_blank">github.com/alkeshkakkad</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Alkesh Kakkad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
